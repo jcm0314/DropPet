@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 통통한 물방울 정령 바디 -->
+    <path
+        android:fillColor="#FF0EA5E9"
+        android:pathData="M24,15 C24,15 13,26 13,33 A11,11 0 1,0 35,33 C35,26 24,15 24,15 Z" />
+    <!-- 싱그러운 잎사귀 -->
+    <path
+        android:fillColor="#FF10B981"
+        android:pathData="M24,16 C17,10 10,12 13,18 C15,21 21,19 24,16 Z" />
+    <path
+        android:fillColor="#FF34D399"
+        android:pathData="M24,16 C31,10 38,12 35,18 C33,21 27,19 24,16 Z" />
+    <!-- 정수리에 맺힌 꽃봉오리 -->
+    <path
+        android:fillColor="#FFF472B6"
+        android:pathData="M24,6 C20,9 20,14 24,16 C28,14 28,9 24,6 Z" />
+    <!-- 반짝이는 눈 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M19,31 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M25.4,31 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+</vector>

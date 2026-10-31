@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 물방울 정령 몸통 -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M24,14 C24,14 14,25 14,32 A10,10 0 1,0 34,32 C34,25 24,14 24,14 Z" />
+    <!-- 생기 돋는 양쪽 초록 잎사귀 -->
+    <path
+        android:fillColor="#FF22C55E"
+        android:pathData="M24,15 C18,9 11,11 14,17 C16,20 21,19 24,15 Z" />
+    <path
+        android:fillColor="#FF4ADE80"
+        android:pathData="M24,15 C30,9 37,11 34,17 C32,20 27,19 24,15 Z" />
+    <!-- 정령 눈/미소 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,30 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M25,30 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+</vector>
+

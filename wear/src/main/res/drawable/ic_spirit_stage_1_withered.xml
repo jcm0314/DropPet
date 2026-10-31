@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 화분/땅 베이스 -->
+    <path
+        android:fillColor="#FF78716C"
+        android:pathData="M14,38 C14,35 34,35 34,38 L32,42 L16,42 Z" />
+    <!-- 시든 줄기 (구부러진 형태) -->
+    <path
+        android:strokeColor="#FFA8A29E"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,36 C24,29 29,24 33,27" />
+    <!-- 처진 마른 잎사귀 -->
+    <path
+        android:fillColor="#FFD6D3D1"
+        android:pathData="M33,27 C37,27 39,31 35,34 C31,35 29,31 33,27 Z" />
+    <!-- 갈라진 마른 물방울 흔적 -->
+    <path
+        android:fillColor="#FFEF4444"
+        android:pathData="M18,16 L20,12 L22,16 A2.5,2.5 0 1,1 18,16 Z" />
+</vector>
+

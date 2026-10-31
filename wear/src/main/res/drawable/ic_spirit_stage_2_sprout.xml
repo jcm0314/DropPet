@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 흙 베이스 -->
+    <path
+        android:fillColor="#FF84CC16"
+        android:pathData="M14,39 C14,36 34,36 34,39 L32,42 L16,42 Z" />
+    <!-- 조금씩 올라오는 새싹 줄기 -->
+    <path
+        android:strokeColor="#FF84CC16"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,38 C24,30 25,24 27,21" />
+    <!-- 작은 새싹 잎 2장 -->
+    <path
+        android:fillColor="#FFA3E635"
+        android:pathData="M26,22 C20,19 16,23 20,27 C23,28 26,25 26,22 Z" />
+    <path
+        android:fillColor="#FFBEF264"
+        android:pathData="M27,21 C32,19 36,22 33,26 C30,28 27,25 27,21 Z" />
+</vector>
+

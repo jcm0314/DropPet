@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DropPet</string>
+    <string name="complication_label">DropPet Hydration</string>
+    <string name="tile_label">DropPet Quick Sip</string>
+    <string name="tile_description">Log water, coffee, zero soda, or protein with one tap and grow your DropPet.</string>
+</resources>
+

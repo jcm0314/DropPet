@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 만개한 수분 정령 바디 -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M24,16 C24,16 12,27 12,34 A12,12 0 1,0 36,34 C36,27 24,16 24,16 Z" />
+    <!-- 잎사귀 -->
+    <path
+        android:fillColor="#FF10B981"
+        android:pathData="M24,17 C16,11 9,13 12,19 C15,22 21,20 24,17 Z" />
+    <path
+        android:fillColor="#FF34D399"
+        android:pathData="M24,17 C32,11 39,13 36,19 C33,22 27,20 24,17 Z" />
+    <!-- 활짝 핀 꽃잎들 -->
+    <path
+        android:fillColor="#FFF43F5E"
+        android:pathData="M24,4 C21,7 21,12 24,15 C27,12 27,7 24,4 Z" />
+    <path
+        android:fillColor="#FFFB7185"
+        android:pathData="M17,7 C17,11 20,14 24,15 C23,11 20,8 17,7 Z" />
+    <path
+        android:fillColor="#FFFB7185"
+        android:pathData="M31,7 C28,8 25,11 24,15 C28,14 31,11 31,7 Z" />
+    <!-- 꽃 중심 황금빛 -->
+    <path
+        android:fillColor="#FFFACC15"
+        android:pathData="M22,11 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <!-- 행복한 눈웃음 -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M17,32 Q19.5,29 22,32" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M26,32 Q28.5,29 31,32" />
+</vector>
+
